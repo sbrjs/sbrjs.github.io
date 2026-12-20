@@ -109,7 +109,7 @@ Mission completed!!! again...
 
 <iframe height='405' width='590' frameborder='0' allowtransparency='true' scrolling='no' src='https://www.strava.com/activities/788038984/embed/a55d2cb881f0d6e5ca6d79e5016d6228cb601c6f'></iframe>
 
-![Different category medals](/files/posts/penang-bridge-international-marathon-2016/images/pbim2016-medals.jpg)
+![Different category medals](/en/blog/penang-bridge-international-marathon-2016/images/pbim2016-medals.jpg)
 
 This year we have different size of medals —— **S**, **M**, **L**. Obviously, **S** is for 10km finisher, **M** is for 21km finisher, **L** is for 42km finisher.
 
@@ -139,4 +139,4 @@ I believe everyone has a target to pursue. Just like 3 years back, my target was
 
 _You can have a meaningful life if you have a dream to pursue_ 😎
 
-![PBIM 2016 certificate](/files/posts/penang-bridge-international-marathon-2016/images/result.png)
+![PBIM 2016 certificate](/en/blog/penang-bridge-international-marathon-2016/images/result.png)

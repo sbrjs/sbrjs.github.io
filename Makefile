@@ -1,10 +1,10 @@
-#include .env
-#export $(shell sed 's/=.*//' .env)
+.PHONY: build serve clean
 
-up:
-	docker-compose up -d
-down:
-	docker-compose down
-connect:
-	docker-compose exec js-blog-hugo sh
+build:
+	HUGO_ENVIRONMENT=production hugo --gc --minify
 
+serve:
+	hugo server -D
+
+clean:
+	rm -rf public resources hugo_stats.json .hugo_build.lock

@@ -1,5 +1,5 @@
 baseURL = "https://blog.jsl.im/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Js's journey"
 theme = "blist"
 metaDataFormat = "yaml"
@@ -11,7 +11,7 @@ DefaultContentLanguageInSubdir = true
   [languages.en]
     contentDir = "content/en" #English
     weight = 1
-    languageName = "English"
+    label = "English"
     [languages.en.params]
       introTitle = "Hey! I'm JS"
       introSubtitle = "My personal life journey"
@@ -124,10 +124,6 @@ DefaultContentLanguageInSubdir = true
   [[params.homepage.social.icons]]
     website = "facebook"
     url = "https://www.facebook.com/jsify"
-
-[[menu.main]]
-  name = "About"
-  url = "/about"
 
 [build]
   writeStats = true

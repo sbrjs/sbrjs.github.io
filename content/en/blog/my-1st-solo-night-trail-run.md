@@ -17,7 +17,7 @@ Before that, I was thinking whether to go or not, or just take a rest... Then I 
 
 Of course, I put Allano lotion in my body, because I know there will have a lot of mosquito
 
-![Allano lotion](/files/posts/my-1st-solo-night-trail-run/images/allano-lotion.jpg)
+![Allano lotion](/en/blog/my-1st-solo-night-trail-run/images/allano-lotion.jpg)
 
 Then, I went Bukit Gasing after having my dinner.
 

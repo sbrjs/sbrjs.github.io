@@ -14,7 +14,7 @@ This is the very first time I travel to foreign country alone. Also my first rac
 
 ## The why
 
-After my [first ultra 50km in Sungai Lembing](/2016/08/28/king-of-sungai-lembing-2016-50km/) back in 2016, I was thought of increase the distance.
+After my [first ultra 50km in Sungai Lembing](/en/blog/king-of-sungai-lembing-2016-50km/) back in 2016, I was thought of increase the distance.
 But then I know, I've no enough time to do much training, so I don't plan to go for 100KM.
 
 I found this race in Facebook, and it has 66KM category, which fulfill my requirement. Then I decided

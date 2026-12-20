@@ -8,7 +8,7 @@ thumbnail: https://c1.staticflickr.com/4/3720/33386807322_ee7e7d84eb_z.jpg
 banner: https://c1.staticflickr.com/4/3720/33386807322_ee7e7d84eb_z.jpg
 ---
 
-I've been rest a while from race after [PBIM 2016](/2016/11/27/penang-bridge-international-marathon-2016/). Thus, I have a bit tension before the race. Another thing is, I have not much training, usually just 10k on weekend. But I have confidence to complete within cut off time :)
+I've been rest a while from race after [PBIM 2016](/en/blog/penang-bridge-international-marathon-2016/). Thus, I have a bit tension before the race. Another thing is, I have not much training, usually just 10k on weekend. But I have confidence to complete within cut off time :)
 
 ![Race mandatory & optional items](https://c1.staticflickr.com/3/2938/33386800002_39633bc553_b.jpg)
 
@@ -44,7 +44,7 @@ From start until CP1 _(9KM)_, my average pace is around 6-7 min/km, I just take 
 
 Then continue to CP2 _(in KM 14.5)_, using about the same pace like CP1, which I felt quite a short distance :)
 
-Actually I didn't know there is a cut off time for every CP, because in [King of Sungai Lembing](/2016/08/28/king-of-sungai-lembing-2016-50km/), there is only 1 cut off in one of the CP. But still, I was 45 minutes ahead the cut off :)
+Actually I didn't know there is a cut off time for every CP, because in [King of Sungai Lembing](/en/blog/king-of-sungai-lembing-2016-50km/), there is only 1 cut off in one of the CP. But still, I was 45 minutes ahead the cut off :)
 
 The challenge comes up in KM 18... I felt a bit hard to breathe, and my heart not feeling comfortable as well. I open up the 2 clips of my hydration bag, and started to walk in average speed. I kept looking for the next CP, unfortunately I didn't see any... still in complete dark in front of me _(because CP area has some lights)_
 
