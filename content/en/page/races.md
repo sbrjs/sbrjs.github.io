@@ -9,24 +9,24 @@ Ultramarathon Statistic: http://statistik.d-u-v.org/getresultperson.php?runner=8
 
 | Race                             | Year | Distance | Timing   | Link                                                  |
 | -------------------------------- | ---- | -------- | -------- | ----------------------------------------------------- |
-| King of Sungai Lembing           | 2016 | 50KM     | 08:47:38 | [View](/2016/08/28/king-of-sungai-lembing-2016-50km/) |
-| TITI ultra                       | 2017 | 50KM     | 07:44:04 | [View](/2017/03/19/titi-ultra-2017-50km/)             |
-| Penang ECO                       | 2017 | 50KM     | 18:08:16 | [View](/2017/05/15/penang-eco-100-2017-50km/)         |
-| Cameron ultra                    | 2017 | 55KM     | 12:40:34 | [View](/2017/07/24/cameron-ultra-trail-2017-55km/)    |
-| Pong Yaeng Trail                 | 2017 | 66KM     | 16:30:11 | [View](/2017/11/05/pong-yaeng-trail-2017-66km/)                                                     |
-| Malaysia Mountain Trail Festival | 2018 | 70KM     | DNF      | [View](/2018/12/01/mmtf-2018-70km/)                   |
+| King of Sungai Lembing           | 2016 | 50KM     | 08:47:38 | [View](/en/blog/king-of-sungai-lembing-2016-50km/) |
+| TITI ultra                       | 2017 | 50KM     | 07:44:04 | [View](/en/blog/titi-ultra-2017-50km/)             |
+| Penang ECO                       | 2017 | 50KM     | 18:08:16 | [View](/en/blog/penang-eco-100-2017-50km/)         |
+| Cameron ultra                    | 2017 | 55KM     | 12:40:34 | [View](/en/blog/cameron-ultra-trail-2017-55km/)    |
+| Pong Yaeng Trail                 | 2017 | 66KM     | 16:30:11 | [View](/en/blog/pong-yaeng-trail-2017-66km/)       |
+| Malaysia Mountain Trail Festival | 2018 | 70KM     | DNF      | [View](/en/blog/mmtf-2018-70km/)                   |
 
 ## My running gears
 
 ![Salomon S-lab sense 6](/img/items/salomon-s-lab-sense-6.jpg)
 
 I've been wearing this to the
-[TITI 50KM](/2017/03/19/titi-ultra-2017-50km/),
-[Penang Triathlon](/2017/04/26/penang-triathlon-2017/), 
-[Penang ECO 50KM](/2017/05/15/penang-eco-100-2017-50km/), 
-[Cameron ultra 50KM](/2017/07/24/cameron-ultra-trail-2017-55km/), 
+[TITI 50KM](/en/blog/titi-ultra-2017-50km/),
+[Penang Triathlon](/en/blog/penang-triathlon-2017/), 
+[Penang ECO 50KM](/en/blog/penang-eco-100-2017-50km/), 
+[Cameron ultra 50KM](/en/blog/cameron-ultra-trail-2017-55km/), 
 Pong Yaeng Trail 66KM,
-[MMTF 70KM](/2018/12/01/mmtf-2018-70km/). 
+[MMTF 70KM](/en/blog/mmtf-2018-70km/). 
 
 It's pretty good in trail, but not so in road. Because the shoelace I can pull it tight easily, so it won't hurt my toe.
 
@@ -114,7 +114,7 @@ I spray this in my toe before the race, can prevent friction as well.
 ![Salomon Gaiter](/img/items/salomon-trail-gaiters.jpg)
 
 I've using this in Pong Yaeng Trail 66KM, 
-[MMTF 70KM](/2018/12/01/mmtf-2018-70km/).
+[MMTF 70KM](/en/blog/mmtf-2018-70km/).
 Especially in MMTF, such a muddy trail, with this gaiter, it prevent sand & mud into my shoes.
 
 <a href="http://invol.co/aff_m?offer_id=100327&aff_id=29636&source=deeplink_generator&url=https%3A%2F%2Fwww.lazada.com.my%2Fshop%2Fsalomon1%2F" target="_blank" rel="nofollow" title="Salomon Gaiter">Get from Lazada</a>

@@ -33,7 +33,7 @@ This was the hardest race I've ever join, also the longest hours race to me _(un
 
 ![Preparing race mandatory items](https://c1.staticflickr.com/5/4158/34646147066_c9e3cb76de_z.jpg)
 
-After came back from [Penang Triathlon](/2017/04/26/penang-triathlon-2017/), I rest for a while, and the training I've done only 3x 10km road & 1x 5.3km trail.
+After came back from [Penang Triathlon](/en/blog/penang-triathlon-2017/), I rest for a while, and the training I've done only 3x 10km road & 1x 5.3km trail.
 
 I should said I have not prepared _(at all)_, that's why I'm so worried.
 
@@ -64,7 +64,7 @@ I thought it was 50km, in fact it was 54.6km... _(4.6km in trail is like 10km in
 See the **blue tape** on my knee? The tape was quite useful when come to the trail run. I bought it few months ago, and I actually forgotten how to tape it on my ankle, so I call the seller who is a physioteraphist, and he immediately send me the video while he was driving. LoL... Really thanks him very much
 
 <video controls>
-    <source src="/files/posts/penang-eco-100-2017-50km/videos/tape-on-ankle.MP4" type="video/mp4">
+    <source src="/en/blog/penang-eco-100-2017-50km/videos/tape-on-ankle.MP4" type="video/mp4">
         Your browser does not support the video.
     </source>
 </video>
@@ -73,7 +73,7 @@ See the **blue tape** on my knee? The tape was quite useful when come to the tra
 
 Everytime there is a briefing before the race
 
-![Penang ECO 100 important number](/files/posts/penang-eco-100-2017-50km/images/important-number.png)
+![Penang ECO 100 important number](/en/blog/penang-eco-100-2017-50km/images/important-number.png)
 
 Must jot down the number in case need any help. Also there is a private taxi service, RM60/trip, but I only carry RM50 with me 😅 .
 
