@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - source
+      - fix/hugo-config
   workflow_dispatch:
 
 permissions:
